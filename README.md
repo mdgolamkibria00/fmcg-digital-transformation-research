@@ -69,4 +69,4 @@ Revolution (4IR) · Consumer engagement · Market competitiveness · Bangladesh
 - [Download the paper (PDF)](fmcg-digital-transformation-paper.pdf)
 
 ## Author
-Md Golam Kibria | MBA | [LinkedIn](https://www.linkedin.com/in/mdkibria)
+Md Golam Kibria | MBA Student | [LinkedIn](https://www.linkedin.com/in/mdkibria)
