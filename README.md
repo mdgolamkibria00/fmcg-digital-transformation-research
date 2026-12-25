@@ -66,7 +66,7 @@ Revolution (4IR) · Consumer engagement · Market competitiveness · Bangladesh
 11. References
 
 ## Full paper
-- [Download the paper (PDF)][fmcg-digital-transformation-paper.pdf](https://github.com/user-attachments/files/36845289/fmcg-digital-transformation-paper.pdf)
+- [Download the paper (PDF)][fmcg-digital-transformation-paper.pdf](https://github.com/user-attachments/files/36845325/fmcg-digital-transformation-paper.pdf)
 
 
 
